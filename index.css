@@ -9,16 +9,14 @@ body {
     display: flex;
     align-items: center;
     justify-content:center;
-    background-color: aqua;     
+    background-color:whitesmoke;     
 }
 
 .container {
     height: 270px;
     width: 550px;
     border-radius:2px;
-    box-shadow: 15px 35px  20px; 
-    background: darkblue;
-    border:1.3px solid #ddd;
+    background: whitesmoke;
 } 
 
 .header {
@@ -82,9 +80,8 @@ body {
     height: 100vh;
     background: #f4f4f4;
 }
-.content h2 {
-    color: darkblue;
-}
+
+
 .content p {
     color: #333;
     line-height: 1.6;
@@ -104,4 +101,39 @@ button:hover {
     color: aqua;
     border: 1px solid aqua;
 }
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;  
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    transition: background 0.3s, color 0.3s;
+}
+li {
+    background: darkblue;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+li:hover {
+    background: aqua;
+    color: darkblue;
+    cursor: pointer;
+}   
+li.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}   
+ 
+.nav-link:hover {
+    background: aqua;                   
+    color: darkblue;
+}
+.nav-link.active {
+    background: aqua;                   
+    color: darkblue;            
+}
+
+
 
